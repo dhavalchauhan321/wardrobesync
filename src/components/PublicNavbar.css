@@ -1,0 +1,87 @@
+.pub-nav {
+  background: rgba(255, 253, 251, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+.pub-nav-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.pub-brand {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.pub-brand span {
+  color: var(--rose);
+}
+
+.pub-nav-links {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.pub-nav-links a {
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 13.5px;
+  padding: 10px 15px;
+  border-radius: 25px;
+}
+
+.pub-nav-links a:hover {
+  background: var(--cream);
+  color: var(--rose);
+}
+
+.pub-nav-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pub-login-btn,
+.pub-register-btn {
+  text-decoration: none;
+  padding: 9px 20px;
+  border-radius: 25px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.pub-login-btn {
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.pub-login-btn:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.pub-register-btn {
+  background: var(--rose);
+  color: white;
+}
+
+.pub-register-btn:hover {
+  background: var(--rose-dark);
+}
+
+@media (max-width: 900px) {
+  .pub-nav-links {
+    display: none;
+  }
+}

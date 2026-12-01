@@ -1,0 +1,455 @@
+.admin-page {
+  min-height: calc(100vh - 74px);
+  background:
+    linear-gradient(rgba(247, 240, 237, 0.94), rgba(247, 240, 237, 0.97)),
+    url("https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600")
+      center/cover fixed;
+}
+
+.admin-content {
+  max-width: 1250px;
+  margin: auto;
+  padding: 50px 25px;
+}
+
+.admin-content.wide {
+  max-width: 1400px;
+}
+
+.admin-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.admin-page-header h1 {
+  font-size: 52px;
+}
+
+.admin-page-header p {
+  color: var(--text);
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.admin-header-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-back-btn,
+.admin-add-btn {
+  padding: 11px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+  border: none;
+}
+
+.admin-back-btn {
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  background: transparent;
+}
+
+.admin-back-btn:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.admin-add-btn {
+  background: var(--navy);
+  color: white;
+}
+
+.admin-add-btn:hover {
+  background: var(--navy-dark);
+  color: white;
+}
+
+/* ============ search ============ */
+
+.admin-search-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(32, 52, 90, 0.06);
+}
+
+.admin-search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-search-input {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 11px 18px;
+  font-size: 13px;
+  outline: none;
+}
+
+.admin-search-input:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(200, 155, 151, 0.12);
+}
+
+.admin-search-btn {
+  border: none;
+  background: var(--navy);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.admin-clear-btn {
+  border: 1px solid var(--border);
+  color: var(--navy);
+  background: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+/* ============ table ============ */
+
+.admin-table-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 12px 35px rgba(32, 52, 90, 0.07);
+  overflow: hidden;
+}
+
+.admin-table-scroll {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table thead th {
+  background: #f7ece9;
+  color: var(--navy);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: left;
+  padding: 15px 14px;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border);
+}
+
+.admin-table tbody td {
+  padding: 14px;
+  font-size: 12.5px;
+  color: var(--text);
+  border-bottom: 1px solid #eee5e1;
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-table tbody tr:hover {
+  background: #fffaf8;
+}
+
+.admin-cloth-name,
+.admin-username {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.admin-tag {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #f7ece9;
+  color: var(--navy);
+  font-size: 10.5px;
+}
+
+.admin-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.admin-status.active {
+  background: #e9f6ee;
+  color: #27834d;
+}
+
+.admin-status.inactive {
+  background: #f9e5e3;
+  color: #b34b45;
+}
+
+.admin-action-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.admin-status-select {
+  width: auto;
+  min-width: 130px;
+  padding: 8px 10px;
+  font-size: 12px;
+  border-radius: 10px;
+}
+
+.admin-action-btn {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 18px;
+  text-decoration: none;
+  font-size: 10.5px;
+  border: none;
+  transition: 0.2s;
+}
+
+.admin-action-btn.edit {
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  background: transparent;
+}
+
+.admin-action-btn.edit:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.admin-action-btn.delete {
+  border: 1px solid #d99b96;
+  color: #b34b45;
+  background: transparent;
+}
+
+.admin-action-btn.delete:hover {
+  background: #b34b45;
+  color: white;
+}
+
+.admin-action-btn.restore,
+.admin-action-btn.activate {
+  background: var(--navy);
+  color: white;
+  border: none;
+}
+
+.admin-action-btn.restore:hover,
+.admin-action-btn.activate:hover {
+  background: var(--navy-dark);
+}
+
+.admin-action-btn.deactivate {
+  border: 1px solid #d99b96;
+  color: #b34b45;
+  background: transparent;
+}
+
+.admin-action-btn.deactivate:hover {
+  background: #b34b45;
+  color: white;
+}
+
+.admin-cloth-thumb {
+  width: 55px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #f7ece9;
+}
+
+.admin-no-image {
+  width: 55px;
+  height: 65px;
+  border-radius: 12px;
+  background: #f7ece9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.admin-empty {
+  text-align: center;
+  padding: 55px;
+  color: #888;
+}
+
+.admin-empty-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* ============ stat cards ============ */
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 10px;
+}
+
+.admin-stat-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 27px;
+  box-shadow: 0 12px 35px rgba(32, 52, 90, 0.07);
+  transition: 0.25s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.admin-stat-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7ece9;
+  border-radius: 14px;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.admin-stat-title {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.admin-stat-number {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 46px;
+  font-weight: 700;
+}
+
+.admin-section-title {
+  font-size: 38px;
+  margin: 50px 0 24px;
+}
+
+.admin-manage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.admin-manage-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(32, 52, 90, 0.06);
+}
+
+.admin-manage-card h3 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.admin-manage-card p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 55px;
+}
+
+.admin-manage-btn {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 12px;
+}
+
+.admin-manage-btn:hover {
+  background: var(--navy-dark);
+}
+
+.admin-footer {
+  text-align: center;
+  padding: 28px;
+  color: #777;
+  font-size: 12px;
+}
+
+.admin-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.admin-gallery-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(32, 52, 90, 0.06);
+}
+
+.admin-gallery-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.admin-gallery-info {
+  padding: 16px;
+}
+
+.admin-gallery-info p {
+  font-size: 12.5px;
+  margin: 8px 0 12px;
+}
+
+@media (max-width: 1000px) {
+  .admin-stats-grid,
+  .admin-manage-grid,
+  .admin-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-table-card {
+    overflow-x: auto;
+  }
+  .admin-table {
+    min-width: 900px;
+  }
+  .admin-page-header h1 {
+    font-size: 40px;
+  }
+  .admin-search-form {
+    flex-direction: column;
+  }
+  .admin-stats-grid,
+  .admin-manage-grid,
+  .admin-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

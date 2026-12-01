@@ -1,0 +1,322 @@
+.wardrobe-page {
+  min-height: calc(100vh - 78px);
+  padding: 65px 6% 90px;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(247, 240, 237, 0.9), rgba(247, 240, 237, 0.97)),
+    url("https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1600")
+      center/cover fixed;
+}
+
+.wardrobe-content {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.page-heading h1 {
+  font-size: 54px;
+  margin: 0 0 14px;
+}
+
+.page-heading p {
+  font-size: 12.5px;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.wardrobe-top {
+  background: rgba(255, 253, 252, 0.96);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(32, 52, 90, 0.06);
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.total-items {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.total-icon {
+  width: 40px;
+  height: 40px;
+  background: #f4e9e6;
+  color: var(--rose);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.total-items strong {
+  font-size: 18px;
+  display: block;
+  color: var(--navy);
+}
+
+.total-items span {
+  font-size: 10.5px;
+  color: #85807e;
+}
+
+.add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--navy);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 11px 22px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.add-btn:hover {
+  background: var(--navy-dark);
+}
+
+.clothes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.clothing-card {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(32, 52, 90, 0.06);
+  transition: 0.25s;
+}
+
+.clothing-card:hover {
+  transform: translateY(-4px);
+}
+
+.clothing-image {
+  height: 210px;
+  background: #f1e8e4;
+}
+
+.clothing-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.clothing-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--rose);
+}
+
+.clothing-details {
+  padding: 18px;
+}
+
+.clothing-details h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.clothing-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.info-tag {
+  font-size: 10.5px;
+  background: var(--cream);
+  color: var(--text);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-radius: 20px;
+  padding: 8px 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: white;
+  color: var(--navy);
+}
+
+.edit-btn:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.delete-btn {
+  border-color: #e2b3ae;
+  color: var(--danger);
+}
+
+.delete-btn:hover,
+.delete-btn.confirm {
+  background: var(--danger);
+  color: white;
+}
+
+.empty-box {
+  background: rgba(255, 253, 252, 0.97);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 70px 30px;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--rose);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.empty-box h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.empty-box p {
+  margin-bottom: 22px;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 40px;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  color: var(--rose);
+}
+
+/* ============ Modal ============ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 42, 72, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-box {
+  background: white;
+  border-radius: 22px;
+  padding: 30px;
+  width: 100%;
+  max-width: 460px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.modal-header h3 {
+  font-size: 26px;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: var(--text);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 1100px) {
+  .clothes-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .clothes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .page-heading h1 {
+    font-size: 40px;
+  }
+  .wardrobe-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .clothes-grid {
+    grid-template-columns: 1fr;
+  }
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* preview of the photo chosen in the add/edit modal */
+.wardrobe-photo-preview {
+  display: block;
+  margin-top: 10px;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}

@@ -1,0 +1,133 @@
+.profile-header {
+  padding: 60px 0;
+  text-align: center;
+  background:
+    linear-gradient(rgba(247, 240, 237, 0.94), rgba(247, 240, 237, 0.94)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600")
+      center/cover;
+}
+
+.profile-header h1 {
+  font-size: 52px;
+}
+
+.profile-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.profile-content {
+  padding: 45px 0 30px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 15px 40px rgba(32, 52, 90, 0.08);
+}
+
+.profile-summary {
+  text-align: center;
+}
+
+.profile-icon {
+  width: 84px;
+  height: 84px;
+  background: var(--cream);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.profile-name {
+  font-size: 30px;
+  margin-top: 14px;
+}
+
+.member-tag {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.profile-summary hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 20px 0;
+}
+
+.info-box {
+  background: var(--cream);
+  border-radius: 15px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  color: var(--navy);
+}
+
+.info-box svg {
+  color: var(--rose);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.info-box strong {
+  font-size: 11px;
+  display: block;
+  color: #8a8580;
+  font-weight: 600;
+}
+
+.profile-forms h3 {
+  font-size: 30px;
+}
+
+.profile-forms .muted {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 4px 0 20px;
+}
+
+.section-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 34px 0;
+}
+
+.app-footer {
+  margin-top: 50px;
+  background: var(--navy-dark);
+  color: #d9dee7;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-header h1 {
+    font-size: 40px;
+  }
+  .profile-card {
+    padding: 22px;
+  }
+}

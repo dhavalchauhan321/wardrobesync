@@ -1,0 +1,80 @@
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(22, 42, 72, 0.45);
+}
+
+.confirm-box {
+  width: 100%;
+  max-width: 420px;
+  background: var(--white, #fff);
+  border-radius: 16px;
+  padding: 26px 24px 22px;
+  box-shadow: 0 24px 60px rgba(22, 42, 72, 0.28);
+}
+
+.confirm-box h3 {
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.confirm-box p {
+  margin: 0 0 22px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.confirm-btn {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.confirm-btn:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.confirm-btn-cancel {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--navy);
+}
+
+.confirm-btn-cancel:hover {
+  background: var(--cream);
+}
+
+.confirm-btn-ok {
+  background: var(--navy);
+  color: #fff;
+}
+
+.confirm-btn-ok:hover {
+  background: var(--navy-dark);
+}
+
+.confirm-btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.confirm-btn-danger:hover {
+  filter: brightness(0.92);
+}

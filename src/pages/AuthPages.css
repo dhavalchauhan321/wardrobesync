@@ -1,0 +1,143 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  background:
+    linear-gradient(rgba(247, 240, 237, 0.9), rgba(247, 240, 237, 0.9)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600")
+      center/cover fixed;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 960px;
+  background: var(--white);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 25px 70px rgba(32, 52, 90, 0.2);
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+}
+
+.auth-left {
+  background: var(--navy);
+  color: white;
+  padding: 55px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-left::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  top: -100px;
+  right: -100px;
+}
+
+.auth-logo {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 38px;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+.auth-logo span {
+  color: var(--rose);
+}
+
+.auth-left h1 {
+  font-size: 48px;
+  color: white;
+  line-height: 1.05;
+  margin: 22px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.auth-left p {
+  color: #dce3ed;
+  line-height: 1.8;
+  font-size: 13.5px;
+  position: relative;
+  z-index: 2;
+}
+
+.auth-right {
+  padding: 50px 46px;
+  background: var(--cream-light);
+}
+
+.auth-right h2 {
+  font-size: 40px;
+  margin-bottom: 4px;
+}
+
+.auth-subtitle {
+  color: #718096;
+  font-size: 13.5px;
+  margin-bottom: 24px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #718096;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13.5px;
+}
+
+.auth-switch a {
+  color: var(--rose);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-demo-hint {
+  text-align: center;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 18px;
+}
+
+.auth-demo-hint code {
+  background: var(--cream);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+@media (max-width: 767px) {
+  .auth-card {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    text-align: center;
+    padding: 36px 28px;
+  }
+
+  .auth-right {
+    padding: 34px 24px;
+  }
+}

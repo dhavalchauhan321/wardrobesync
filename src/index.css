@@ -1,0 +1,266 @@
+:root {
+  --cream: #f7f0ed;
+  --cream-light: #fffdfc;
+  --navy: #20345a;
+  --navy-dark: #162a48;
+  --rose: #c89b97;
+  --rose-dark: #b9827d;
+  --text: #4a5568;
+  --white: #ffffff;
+  --border: #eaded9;
+  --danger: #b3413c;
+  --success: #2f7d4f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Cormorant Garamond", serif;
+  margin: 0;
+  color: var(--navy);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.rose {
+  color: var(--rose);
+  font-style: italic;
+}
+
+/* ============================
+   Shared form controls
+============================ */
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.field .hint {
+  font-weight: 400;
+  color: #a0a0a0;
+}
+
+.control {
+  width: 100%;
+  border: 1px solid #ddd2ce;
+  border-radius: 12px;
+  padding: 12px 15px;
+  background: var(--white);
+  transition: 0.2s;
+  color: var(--navy);
+}
+
+.control:focus {
+  outline: none;
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(200, 155, 151, 0.15);
+}
+
+textarea.control {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* ============================
+   Buttons
+============================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 26px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: var(--white);
+  box-shadow: 0 10px 25px rgba(32, 52, 90, 0.15);
+}
+
+.btn-primary:hover {
+  background: var(--navy-dark);
+  transform: translateY(-2px);
+  color: var(--white);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+}
+
+.btn-outline:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.btn-rose {
+  background: var(--rose);
+  color: var(--white);
+}
+
+.btn-rose:hover {
+  background: var(--rose-dark);
+}
+
+.btn-danger-outline {
+  background: transparent;
+  border: 1px solid #e2b3ae;
+  color: var(--danger);
+}
+
+.btn-danger-outline:hover {
+  background: var(--danger);
+  color: var(--white);
+  border-color: var(--danger);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* ============================
+   Alerts
+============================ */
+
+.alert {
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.alert-success {
+  background: #e9f6ee;
+  color: var(--success);
+  border: 1px solid #cdeadb;
+}
+
+.alert-danger {
+  background: #fbeceb;
+  color: var(--danger);
+  border: 1px solid #f2d2cf;
+}
+
+.alert-warning {
+  background: #fdf3e3;
+  color: #93650f;
+  border: 1px solid #f5e2b8;
+}
+
+/* ============================
+   Card shells
+============================ */
+
+.card-surface {
+  background: rgba(255, 253, 252, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: 0 15px 40px rgba(32, 52, 90, 0.08);
+}
+
+/* ============================
+   Small heading eyebrow
+============================ */
+
+.small-heading {
+  color: var(--rose);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 0 18px;
+  }
+}
+
+/* ============ accessibility ============ */
+
+/* visible keyboard focus on everything interactive */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+/* respect "reduce motion" settings (slider fade, spinners, hover animations) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
